@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Sreeja Matam! 👋
 
-<!--
-**sreeja-matam/sreeja-matam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AEM System Administrator | DevOps | AI & ML | Exploring core devops and MLOps
 
-Here are some ideas to get you started:
+I'm a technology professional at Accenture with experience in Adobe Experience Manager (AEM) System Administration and DevOps operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with enterprise environments, deployment processes, CI/CD workflows, automation and infrastructure operations.
+
+With an academic background in Artificial Intelligence and Data Science, I'm also interested in Machine Learning, Deep Learning and the intersection of DevOps and AI.
+
+### 💻 Professional Focus
+- AEM System Administration
+- DevOps & CI/CD
+- Jenkins and Deployment Automation
+- Linux and Enterprise Application Operations
+- Application Monitoring and Troubleshooting
+
+### 🌱 Currently Learning
+- Advanced DevOps and Cloud Technologies
+- Python Programming
+- Machine Learning and Deep Learning
+- MLOps and ML Pipelines
+- Model Deployment and Monitoring
+
+### 🛠️ Technologies & Tools
+- **DevOps:** Jenkins, UDeploy, GitHub
+- **AEM:** Adobe Experience Manager, CRX Package Manager
+- **Systems:** Linux
+- **Monitoring:** Splunk, Dynatrace
+- **Programming:** Python
+
+### 🎯 Career Interests
+DevOps Engineering | Cloud Infrastructure | MLOps | ML Infrastructure
+
+### 🤝 Let's Connect
+- LinkedIn: www.linkedin.com/in/sreeja-matam
+
+Always interested in learning, building projects and connecting with technology professionals!
